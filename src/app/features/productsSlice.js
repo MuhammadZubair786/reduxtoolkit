@@ -3,7 +3,7 @@ import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 export const fetchProduct = createAsyncThunk(
     "products/fetchProducts",
     async()=>{
-        const response = await fetch("http://dummyjson.com/products")
+        const response = await fetch("https://dummyjson.com/products")
         console.log("test")
         if(!response.ok){
             throw new Error("Product not fetch")
